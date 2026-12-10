@@ -1,0 +1,10 @@
+torch>=2.1
+timm
+kagglehub
+opencv-python
+pillow
+numpy
+pandas
+scikit-learn
+matplotlib
+seaborn
