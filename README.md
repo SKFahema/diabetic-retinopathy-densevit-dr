@@ -12,6 +12,24 @@ DenseViT-DR grades diabetic retinopathy into five severity levels from fundus ph
 | APTOS 2019 (Gaussian-filtered), held-out test split | **96.33%** |
 | Independent clinical dataset, Bangladesh Eye Hospital (no fine-tuning) | **90.40%** |
 
+## Figures
+
+Figures from the paper (© 2026 IEEE, reproduced from the ICCSDFAI 2026 paper).
+
+| | |
+|---|---|
+| ![Architecture](figures/fig2_architecture.png) **Fig. 2** DenseViT-DR architecture | ![Confusion matrix](figures/fig5_confusion_matrix.png) **Fig. 5** Confusion matrix (%) |
+| ![PR curves](figures/fig4_pr_curves.png) **Fig. 4** Precision–recall curves | ![ROC](figures/fig6_roc_curves.png) **Fig. 6** ROC curves |
+
+![Training curves](figures/fig3_training_curves.png)
+**Fig. 3** Training and validation curves
+
+![External validation](figures/fig7_external_validation.png)
+**Fig. 7** APTOS held-out vs. independent clinical validation
+
+![Grad-CAM](figures/fig8_gradcam.png)
+**Fig. 8** Grad-CAM explanation
+
 ## Method
 
 1. Diabetic Retinopathy Gaussian-filtered dataset (derived from APTOS 2019), 5 classes, duplicate images removed, stratified 80 / 20 split
@@ -28,6 +46,7 @@ DenseViT-DR grades diabetic retinopathy into five severity levels from fundus ph
 diabetic-retinopathy-densevit-dr/
 ├── notebooks/
 │   └── DenseViT_DR_Diabetic_Retinopathy.ipynb   full pipeline, runs top to bottom
+├── figures/                       figures from the paper
 ├── requirements.txt
 └── README.md
 ```
